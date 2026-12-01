@@ -3,7 +3,7 @@ from datetime import datetime, timezone
 import re
 from cnv_mapping import CF_STANDARD_NAME_VOCABULARY
 
-PLATFORMS = {"WS": "RV_FG_Walton_Smith", "WB": "RV_Weatherbird_II", "SV": "RV_Savannah", "SAV": "RV_Savannah", "HG": "RV_hogarth"}
+PLATFORMS = {"WS": "RV_FG_Walton_Smith", "WB": "RV_Weatherbird_II", "SV": "RV_Savannah", "SAV": "RV_Savannah", "HG": "RV_Hogarth"}
 FIXED_DEFAULTS = {
     "source": "Sea-Bird CNV processed ASCII", "source_format": "Sea-Bird CNV",
     "processing_level": "Geophysical units from processed CNV data",
