@@ -167,7 +167,7 @@ The other derived-section descriptions are not evaluated as expressions or copie
 as literal attributes. This avoids publishing example dates or another cast's ID.
 
 Platform prefixes: WS -> `RV_FG_Walton_Smith`, WB -> `RV_Weatherbird_II`,
-SV/SAV -> `RV_Savannah`, HG -> `RV_hogarth`. Unknown prefixes require review.
+SV/SAV -> `RV_Savannah`, HG -> `RV_Hogarth`. Unknown prefixes require review.
 Vessel ownership does not replace the configured NOAA dataset institution.
 
 `date_created` is conversion UTC; QC updates `date_modified` and
