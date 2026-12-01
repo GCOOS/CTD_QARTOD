@@ -51,7 +51,6 @@ def prepare_profile(input_path, *, root=REPO_ROOT, profile_path=None):
         "output": {"mode": "duplicate", "directory": str(root / "output" / f"{scope}_QC")},
         "paths": {"cnv_mapping": str(mapping_path)},
     })
-    profile["erddap"].update({"output_xml": str(root / "output" / "erddap" / f"{scope.lower()}_datasets.xml"),
-                              "filedir_prefix": f"/data/erddap/{scope}_QC"})
+    profile["erddap"]["output_xml"] = str(root / "output" / "erddap" / f"{scope.lower()}_datasets.xml")
     _atomic_json(profile_path, profile)
     return profile_path

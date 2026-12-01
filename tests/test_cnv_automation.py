@@ -232,6 +232,7 @@ def test_automatic_end_to_end_and_editable_limit_folder(tmp_path):
     assert profile.netcdf_global_attributes['creator_name'] == 'Christopher R. Kelble'
     assert 'qc_limits' not in json.loads(profile.profile_path.read_text())
     assert profile.paths.spike_thresholds is None
+    assert profile.erddap.filedir_prefix == '/data/erddap/SFER_CTD'
     report = convert_cnv(source, profile.data_root, profile.paths.cnv_mapping,
                          netcdf_global_attributes=profile.netcdf_global_attributes,
                          netcdf_fixed_global_attributes=profile.netcdf_fixed_global_attributes,

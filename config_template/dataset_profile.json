@@ -125,7 +125,7 @@
   },
   "erddap": {
     "output_xml": "output/erddap/datasets.xml",
-    "filedir_prefix": "/data/erddap/DATASET_QC",
+    "filedir_prefix": "/data/erddap/SFER_CTD",
     "dataset_id_prefix": "SFER_CTD_",
     "required_global_attributes": [
       "title",
